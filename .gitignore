@@ -1,3 +1,4 @@
 *~
 .zig-cache
 Cargo.lock
+LOG.md
