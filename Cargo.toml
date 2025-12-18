@@ -1,0 +1,12 @@
+[package]
+name = "uri_encode"
+version = "1.0.3"
+edition = "2018"
+description = "URI percent encoding (encodeURI, encodeURIComponent, urlencode)"
+homepage = "https://github.com/jedisct1/rust-uri-encode"
+keywords = ["uri", "encode", "encodeuri", "encodeuricomponents", "urlencode"]
+license = "ISC"
+
+[lib]
+name = "uri_encode"
+path = "src/lib.rs"
