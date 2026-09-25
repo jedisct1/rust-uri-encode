@@ -1,6 +1,6 @@
 [package]
 name = "uri_encode"
-version = "1.0.4"
+version = "1.0.5"
 edition = "2018"
 description = "URL and URI percent encoding with JavaScript-style encodeURI and encodeURIComponent functions, plus query encoding."
 homepage = "https://github.com/jedisct1/rust-uri-encode"
