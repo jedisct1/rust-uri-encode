@@ -2,13 +2,13 @@
 name = "uri_encode"
 version = "1.0.4"
 edition = "2018"
-description = "URI percent-encoding (encodeURI, encodeURIComponent, urlencode)"
+description = "URL and URI percent encoding with JavaScript-style encodeURI and encodeURIComponent functions, plus query encoding."
 homepage = "https://github.com/jedisct1/rust-uri-encode"
 repository = "https://github.com/jedisct1/rust-uri-encode"
 documentation = "https://docs.rs/uri_encode"
 readme = "README.md"
 license = "ISC"
-keywords = ["uri", "url", "encode", "percent-encoding", "urlencode"]
+keywords = ["url", "uri", "percent-encoding", "urlencode", "encodeuricomponent"]
 categories = ["encoding", "web-programming"]
 
 [lib]
