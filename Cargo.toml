@@ -9,6 +9,7 @@ readme = "README.md"
 license = "ISC"
 keywords = ["url", "uri", "percent-encoding", "urlencode", "encodeuricomponent"]
 categories = ["encoding", "web-programming"]
+include = ["/src/**/*.rs", "/README.md"]
 
 [lib]
 name = "uri_encode"
